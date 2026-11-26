@@ -1,0 +1,49 @@
+{
+  "recorded_at": "2026-11-26T16:04:14.774448+02:00",
+  "model": "gemini-3.5-flash-lite",
+  "calls": 16,
+  "input_tokens": 3902,
+  "output_tokens": 2006,
+  "data": {
+    "vague": "Since you didn't mention your starting point or budget, I have put together a classic, highly-rated **4-day itinerary to the Pacific Northwest (Seattle & Olympic National Park)** for mid-to-late May. \n\nMay is one of the best months to visit this region: the spring flowers are blooming, waterfalls are rushing from the melting mountain snow, and the summer crowds haven't arrived yet.\n\n---\n\n### **Destination: Seattle & Nature Escape (Washington, USA)**\n*Best for: A mix of vibrant city culture, incredible coffee, and dramatic nature (mountains, rainforests, and coastlines).*\n\n#### **Day 1: Classic Seattle Culture & Views**\n*   **Morning:** Start your trip at **Pike Place Market**. Watch the fishmongers throw fish, grab a fresh pastry, and visit the very first Starbucks. \n*   **Lunch:** Eat your way through the market—try fresh oysters, chowder at Pike Place Chowder, or piroshkies from Piroshky Piroshky.\n*   **Afternoon:** Walk down to the Seattle Waterfront and ride the **Seattle Great Wheel** for panoramic views of Puget Sound. Afterward, take the Monorail (a fun piece of 1962 World's Fair history) up to the **Seattle Center**.\n*   **Late Afternoon:** Go up the **Space Needle** or visit the breathtaking **Chihuly Garden and Glass** exhibit right next door.\n*   **Dinner:** Head to Capitol Hill for dinner at Canon (world-class cocktails) or Stateside (incredible French-Vietnamese fusion).\n\n#### **Day 2: Islands & Maritime History**\n*   **Morning:** Grab coffee and take the morning Washington State Ferry from downtown Seattle across Puget Sound to **Bainbridge Island** (a gorgeous 35-minute scenic ride). \n*   **Daytime:** Rent a bike or walk the cute downtown of Bainbridge (Winslow) filled with boutiques, art galleries, and bakeries. Have lunch at **Restaurant Marché**.\n*   **Afternoon:** Take the ferry back to Seattle and head to **Pioneer Square**, Seattle’s historic neighborhood. Take the **Underground Tour** to learn about the city’s quirky history built right on top of the old 19th-century streets.\n*   **Dinner:** Enjoy fresh Pacific Northwest seafood at **The Walrus and the Carpenter** in the trendy Ballard neighborhood.\n\n#### **Day 3: Day Trip to Olympic National Park**\n*   *Tip: Rent a car for this day.*\n*   **Morning:** Take an early ferry from Edmonds to Kingston, then drive out to **Olympic National Park**. Head straight to **Hurricane Ridge** (check road conditions ahead of time). In May, you’ll likely see snow-capped peaks mixed with blooming alpine meadows.\n*   **Lunch:** Grab picnic supplies or eat in the charming, Victorian seaport town of **Port Townsend**.\n*   **Afternoon:** Drive out to the **Hoh Rain Forest** (if you don't mind a bit more driving) or explore the dramatic, driftwood-strewn beaches of **Ruby Beach** or **Second Beach**. The moss-draped trees in May are a brilliant, vibrant green.\n*   **Evening:** Drive back toward Seattle, stopping for a casual dinner in Port Angeles or Kingston before taking the late ferry home.\n\n#### **Day 4: Gardens, Coffee, and Departure**\n*   **Morning:** May is peak blooming season for Seattle's flora. Visit the **Washington Park Arboretum** or the **Ballard Locks** to watch boats pass and see the salmon ladders. \n*   **Brunch:** Have a leisurely brunch at **Oddfellows Café** in Capitol Hill.\n*   **Afternoon:** Do some final souvenir shopping or visit the stunning Gothic-style **Sphinx and Papyrus bookstore** (Seattle Public Library Central Library), an architectural marvel. \n*   Head to the airport for your evening flight home.\n\n---\n\n### **Alternative 4-Day May Ideas:**\nIf the Pacific Northwest isn't your vibe, let me know your preferences and I can rewrite the itinerary for one of these:\n1.  **Charleston, South Carolina & Savannah, Georgia:** Historic charm, Spanish moss, and incredible Southern food before the intense summer humidity hits.\n2.  **Montreal & Quebec City, Canada:** European flair, cobblestone streets, and incredible food without crossing the Atlantic.\n3.  **Sedona & Grand Canyon, Northern Arizona:** Perfect May hiking weather before the desert gets too hot. \n\n**Where are you starting from, and what kind of vibe are you looking for (relaxing, foodie, outdoorsy, historical)?**",
+    "personal": {
+      "brief": {
+        "origin": "Iasi",
+        "destination": "Vancouver",
+        "dates": "27 December 2026 - 3 January 2027",
+        "travelers": 2,
+        "budget_eur": null,
+        "budget_open": true,
+        "interests": [
+          "Supernatural convention",
+          "filming locations",
+          "city sights"
+        ],
+        "pace": null,
+        "avoid": []
+      },
+      "questions": 1,
+      "missing": []
+    },
+    "simulated": {
+      "brief": {
+        "origin": "Iași, Romania",
+        "destination": "Italy",
+        "dates": "12-16 May",
+        "travelers": 2,
+        "budget_eur": 1000,
+        "budget_open": false,
+        "interests": [
+          "street food",
+          "old history"
+        ],
+        "pace": "relaxed",
+        "avoid": [
+          "early mornings"
+        ]
+      },
+      "questions": 6,
+      "missing": []
+    }
+  }
+}

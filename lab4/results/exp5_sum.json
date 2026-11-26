@@ -1,0 +1,30 @@
+{
+  "recorded_at": "2026-11-26T16:13:46.615663+02:00",
+  "model": "gemini-3.5-flash-lite",
+  "calls": 12,
+  "input_tokens": 9393,
+  "output_tokens": 719,
+  "data": [
+    {
+      "answer": "To get from Iasi to Lisbon on 12 May 2026 (connecting via Bucharest) and stay 3 nights in a central 3-star hotel in Lisbon:\n\n* **Iasi to Bucharest flight:** €39\n* **Bucharest to Lisbon flight:** €167\n* **Hotel (3 nights in Lisbon):** €222\n* **Total cost:** €428",
+      "correct": true,
+      "calls": 4,
+      "input_tokens": 3131,
+      "tool_seconds": 4.0
+    },
+    {
+      "answer": "The total cost for one person from Iasi to Lisbon on 12 May 2027, including 3 hotel nights, is **428 EUR** (broken down as 39 EUR for Iasi–Bucharest, 167 EUR for Bucharest–Lisbon, and 222 EUR for the 3-night hotel stay in Lisbon).",
+      "correct": true,
+      "calls": 4,
+      "input_tokens": 3131,
+      "tool_seconds": 4.0
+    },
+    {
+      "answer": "To get from Iasi to Lisbon on 12 May (connecting via Bucharest) and stay 3 nights in a central 3-star hotel, the total cost for one person is **428 EUR**:\n\n* **Iasi to Bucharest flight:** 39 EUR\n* **Bucharest to Lisbon flight:** 167 EUR\n* **Hotel (3 nights in Lisbon):** 222 EUR",
+      "correct": true,
+      "calls": 4,
+      "input_tokens": 3131,
+      "tool_seconds": 4.0
+    }
+  ]
+}

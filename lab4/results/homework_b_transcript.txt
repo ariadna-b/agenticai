@@ -1,0 +1,13 @@
+run 1 plain: success=False, attempts=3, calls=3, output tokens=542
+  .. rate limited (429), waiting 20 s
+  .. rate limited (429), waiting 40 s
+run 1 lessons: success=True, attempts=2, calls=3, output tokens=489
+run 2 plain: success=False, attempts=3, calls=3, output tokens=494
+run 2 lessons: success=True, attempts=2, calls=3, output tokens=530
+run 3 plain: success=False, attempts=3, calls=3, output tokens=496
+run 3 lessons: success=True, attempts=2, calls=3, output tokens=499
+run 4 plain: success=False, attempts=3, calls=3, output tokens=523
+run 4 lessons: success=True, attempts=2, calls=3, output tokens=468
+run 5 plain: success=False, attempts=3, calls=3, output tokens=520
+run 5 lessons: success=True, attempts=2, calls=3, output tokens=484
+Saved D:\uni\iao1\sem1\agenticai\lab4\results\homework_b.json

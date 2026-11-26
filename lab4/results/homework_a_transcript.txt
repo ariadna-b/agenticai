@@ -1,0 +1,9 @@
+Vouchers (4, 9, 10, 13)
+  direct: 1/5, 5 calls
+  .. rate limited (429), waiting 20 s
+  .. rate limited (429), waiting 40 s
+  search: False, 10 calls, None
+Vouchers (1, 5, 5, 5)
+  direct: 0/5, 5 calls
+  search: False, 10 calls, None
+Saved D:\uni\iao1\sem1\agenticai\lab4\results\homework_a.json

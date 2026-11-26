@@ -1,0 +1,14 @@
+{
+  "recorded_at": "2026-11-26T16:13:30.071871+02:00",
+  "model": "gemini-3.5-flash-lite",
+  "calls": 3,
+  "input_tokens": 1764,
+  "output_tokens": 134,
+  "data": {
+    "system": "You are a travel assistant. Use the tools for every price and every forecast; never guess numbers. Today is 2026-11-26 in Europe/Bucharest; interpret a month/day without a year as its next occurrence on or after today (in these questions, 12 May means 2027-05-12) and pass that full date to the tools.",
+    "answer": "Your nearest airport is Iasi. On 12 May (2027), the cheapest one-way economy flight to Rome is €142, while the flight to Barcelona is €118. Therefore, it is cheaper to fly to Barcelona.",
+    "calls": 3,
+    "input_tokens": 1764,
+    "tool_seconds": 3.0
+  }
+}

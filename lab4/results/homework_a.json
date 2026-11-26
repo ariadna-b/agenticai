@@ -1,0 +1,504 @@
+{
+  "recorded_at": "2026-11-26T16:16:06.058970+02:00",
+  "model": "gemini-3.5-flash-lite",
+  "calls": 30,
+  "input_tokens": 2084,
+  "output_tokens": 2433,
+  "data": [
+    {
+      "vouchers": [
+        4,
+        9,
+        10,
+        13
+      ],
+      "direct": {
+        "correct": 1,
+        "runs": 5,
+        "rows": [
+          {
+            "expression": "13 + 10 + 9 - 4",
+            "valid": false,
+            "check": "Exact result: 28"
+          },
+          {
+            "expression": "13 - 9 + 10 + 4",
+            "valid": false,
+            "check": "Exact result: 18"
+          },
+          {
+            "expression": "13 + 10 + 9 - 4",
+            "valid": false,
+            "check": "Exact result: 28"
+          },
+          {
+            "expression": "(13 - 9) * (10 - 4)",
+            "valid": true,
+            "check": "Exact result: 24"
+          },
+          {
+            "expression": "13 - 9 + 10 + 4",
+            "valid": false,
+            "check": "Exact result: 18"
+          }
+        ],
+        "calls": 5,
+        "in_tokens": 205,
+        "out_tokens": 111,
+        "seconds": 11.436137599957874
+      },
+      "search": {
+        "expression": null,
+        "valid": false,
+        "check": "no solution found by this search",
+        "trace": [
+          {
+            "depth": 1,
+            "candidates": [
+              {
+                "id": 0,
+                "numbers": [
+                  "10",
+                  "13",
+                  "13"
+                ]
+              },
+              {
+                "id": 1,
+                "numbers": [
+                  "4",
+                  "9",
+                  "-3"
+                ]
+              },
+              {
+                "id": 2,
+                "numbers": [
+                  "9",
+                  "10",
+                  "52"
+                ]
+              }
+            ],
+            "ratings": {
+              "0": "impossible",
+              "1": "sure",
+              "2": "impossible"
+            },
+            "chosen": [
+              1,
+              0,
+              2
+            ],
+            "failure": null
+          },
+          {
+            "depth": 2,
+            "candidates": [
+              {
+                "id": 0,
+                "numbers": [
+                  "4",
+                  "-27"
+                ]
+              },
+              {
+                "id": 1,
+                "numbers": [
+                  "-3",
+                  "13"
+                ]
+              },
+              {
+                "id": 2,
+                "numbers": [
+                  "9",
+                  "7"
+                ]
+              },
+              {
+                "id": 3,
+                "numbers": [
+                  "13",
+                  "23"
+                ]
+              },
+              {
+                "id": 4,
+                "numbers": [
+                  "10",
+                  "0"
+                ]
+              },
+              {
+                "id": 5,
+                "numbers": [
+                  "9",
+                  "42"
+                ]
+              },
+              {
+                "id": 6,
+                "numbers": [
+                  "52",
+                  "19"
+                ]
+              },
+              {
+                "id": 7,
+                "numbers": [
+                  "10",
+                  "52/9"
+                ]
+              }
+            ],
+            "ratings": {
+              "0": "impossible",
+              "1": "impossible",
+              "2": "impossible",
+              "3": "impossible",
+              "4": "impossible",
+              "5": "impossible",
+              "6": "impossible",
+              "7": "impossible"
+            },
+            "chosen": [
+              0,
+              1,
+              2
+            ],
+            "failure": "propose lost every solvable continuation"
+          },
+          {
+            "depth": 3,
+            "candidates": [
+              {
+                "id": 0,
+                "numbers": [
+                  "-23"
+                ]
+              },
+              {
+                "id": 1,
+                "numbers": [
+                  "-108"
+                ]
+              },
+              {
+                "id": 2,
+                "numbers": [
+                  "31"
+                ]
+              },
+              {
+                "id": 3,
+                "numbers": [
+                  "10"
+                ]
+              },
+              {
+                "id": 4,
+                "numbers": [
+                  "16"
+                ]
+              },
+              {
+                "id": 5,
+                "numbers": [
+                  "-39"
+                ]
+              },
+              {
+                "id": 6,
+                "numbers": [
+                  "63"
+                ]
+              },
+              {
+                "id": 7,
+                "numbers": [
+                  "2"
+                ]
+              }
+            ],
+            "ratings": {
+              "0": "impossible",
+              "1": "impossible",
+              "2": "impossible",
+              "3": "impossible",
+              "4": "impossible",
+              "5": "impossible",
+              "6": "impossible",
+              "7": "impossible"
+            },
+            "chosen": [
+              0,
+              1,
+              2
+            ],
+            "failure": null
+          }
+        ],
+        "calls": 10,
+        "in_tokens": 836,
+        "out_tokens": 1045,
+        "seconds": 91.25295010002446
+      }
+    },
+    {
+      "vouchers": [
+        1,
+        5,
+        5,
+        5
+      ],
+      "direct": {
+        "correct": 0,
+        "runs": 5,
+        "rows": [
+          {
+            "expression": "5 * 5 - (1 / 5)",
+            "valid": false,
+            "check": "Exact result: 124/5"
+          },
+          {
+            "expression": "5 * 5 - (5 / 1)",
+            "valid": false,
+            "check": "Exact result: 20"
+          },
+          {
+            "expression": "5 * 5 - 5 / 1",
+            "valid": false,
+            "check": "Exact result: 20"
+          },
+          {
+            "expression": "5 * 5 - 5 / 1",
+            "valid": false,
+            "check": "Exact result: 20"
+          },
+          {
+            "expression": "5 * 5 - (5 / 1)",
+            "valid": false,
+            "check": "Exact result: 20"
+          }
+        ],
+        "calls": 5,
+        "in_tokens": 195,
+        "out_tokens": 100,
+        "seconds": 13.346923199977027
+      },
+      "search": {
+        "expression": null,
+        "valid": false,
+        "check": "no solution found by this search",
+        "trace": [
+          {
+            "depth": 1,
+            "candidates": [
+              {
+                "id": 0,
+                "numbers": [
+                  "1",
+                  "5",
+                  "25"
+                ]
+              },
+              {
+                "id": 1,
+                "numbers": [
+                  "5",
+                  "5",
+                  "6"
+                ]
+              },
+              {
+                "id": 2,
+                "numbers": [
+                  "1",
+                  "5",
+                  "10"
+                ]
+              }
+            ],
+            "ratings": {
+              "0": "impossible",
+              "1": "sure",
+              "2": "likely"
+            },
+            "chosen": [
+              1,
+              2,
+              0
+            ],
+            "failure": "propose lost every solvable continuation"
+          },
+          {
+            "depth": 2,
+            "candidates": [
+              {
+                "id": 0,
+                "numbers": [
+                  "6",
+                  "10"
+                ]
+              },
+              {
+                "id": 1,
+                "numbers": [
+                  "5",
+                  "30"
+                ]
+              },
+              {
+                "id": 2,
+                "numbers": [
+                  "5",
+                  "-1"
+                ]
+              },
+              {
+                "id": 3,
+                "numbers": [
+                  "1",
+                  "15"
+                ]
+              },
+              {
+                "id": 4,
+                "numbers": [
+                  "5",
+                  "10"
+                ]
+              },
+              {
+                "id": 5,
+                "numbers": [
+                  "10",
+                  "4"
+                ]
+              },
+              {
+                "id": 6,
+                "numbers": [
+                  "1",
+                  "-20"
+                ]
+              },
+              {
+                "id": 7,
+                "numbers": [
+                  "25",
+                  "6"
+                ]
+              },
+              {
+                "id": 8,
+                "numbers": [
+                  "5",
+                  "24"
+                ]
+              }
+            ],
+            "ratings": {
+              "0": "impossible",
+              "1": "impossible",
+              "2": "impossible",
+              "3": "impossible",
+              "4": "impossible",
+              "5": "impossible",
+              "6": "impossible",
+              "7": "impossible",
+              "8": "sure"
+            },
+            "chosen": [
+              8,
+              0,
+              1
+            ],
+            "failure": null
+          },
+          {
+            "depth": 3,
+            "candidates": [
+              {
+                "id": 0,
+                "numbers": [
+                  "29"
+                ]
+              },
+              {
+                "id": 1,
+                "numbers": [
+                  "19"
+                ]
+              },
+              {
+                "id": 2,
+                "numbers": [
+                  "120"
+                ]
+              },
+              {
+                "id": 3,
+                "numbers": [
+                  "16"
+                ]
+              },
+              {
+                "id": 4,
+                "numbers": [
+                  "60"
+                ]
+              },
+              {
+                "id": 5,
+                "numbers": [
+                  "4"
+                ]
+              },
+              {
+                "id": 6,
+                "numbers": [
+                  "35"
+                ]
+              },
+              {
+                "id": 7,
+                "numbers": [
+                  "25"
+                ]
+              },
+              {
+                "id": 8,
+                "numbers": [
+                  "6"
+                ]
+              }
+            ],
+            "ratings": {
+              "0": "impossible",
+              "1": "impossible",
+              "2": "impossible",
+              "3": "impossible",
+              "4": "impossible",
+              "5": "impossible",
+              "6": "impossible",
+              "7": "impossible",
+              "8": "impossible"
+            },
+            "chosen": [
+              0,
+              1,
+              2
+            ],
+            "failure": null
+          }
+        ],
+        "calls": 10,
+        "in_tokens": 848,
+        "out_tokens": 1177,
+        "seconds": 23.321326200006297
+      }
+    }
+  ]
+}

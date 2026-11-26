@@ -1,0 +1,158 @@
+  .. rate limited (429), waiting 20 s
+  .. rate limited (429), waiting 40 s
+{
+  "variant": "short",
+  "correct": 0,
+  "parsed": 5,
+  "runs": 5,
+  "average_output_tokens": 9,
+  "vote": [
+    [
+      [
+        "yes",
+        136.0
+      ],
+      2
+    ]
+  ],
+  "samples": [
+    [
+      [
+        "yes",
+        163.0
+      ],
+      9,
+      "Answer: yes, EUR 163"
+    ],
+    [
+      [
+        "yes",
+        164.0
+      ],
+      9,
+      "Answer: yes, EUR 164"
+    ],
+    [
+      [
+        "yes",
+        160.0
+      ],
+      9,
+      "Answer: yes, EUR 160"
+    ],
+    [
+      [
+        "yes",
+        136.0
+      ],
+      9,
+      "Answer: yes, EUR 136"
+    ],
+    [
+      [
+        "yes",
+        136.0
+      ],
+      9,
+      "Answer: yes, EUR 136"
+    ]
+  ]
+}
+  .. rate limited (429), waiting 20 s
+{
+  "variant": "better",
+  "correct": 5,
+  "parsed": 5,
+  "runs": 5,
+  "average_output_tokens": 400.4,
+  "vote": [
+    [
+      [
+        "yes",
+        34.0
+      ],
+      5
+    ]
+  ],
+  "samples": [
+    [
+      [
+        "yes",
+        34.0
+      ],
+      467,
+      "Answer: yes, 34"
+    ],
+    [
+      [
+        "yes",
+        34.0
+      ],
+      372,
+      "Answer: yes, 34"
+    ],
+    [
+      [
+        "yes",
+        34.0
+      ],
+      398,
+      "Answer: yes, 34"
+    ],
+    [
+      [
+        "yes",
+        34.0
+      ],
+      337,
+      "Answer: yes, 34"
+    ],
+    [
+      [
+        "yes",
+        34.0
+      ],
+      428,
+      "Answer: yes, EUR 34"
+    ]
+  ]
+}
+{
+  "variant": "code",
+  "correct": 5,
+  "runs": 5,
+  "average_output_tokens": 41.4,
+  "samples": [
+    {
+      "expression": "(2 * 2 * 129) + (4 * 85) + (2 * 4 * 2.50) + (2 * 45)",
+      "total": "966",
+      "correct": true,
+      "output_tokens": 42
+    },
+    {
+      "expression": "(129 * 2 * 2) + (85 * 4) + (2.50 * 2 * 4) + (45 * 2)",
+      "total": "966",
+      "correct": true,
+      "output_tokens": 42
+    },
+    {
+      "expression": "(2 * 2 * 129) + (4 * 85) + (2 * 4 * 2.50) + (2 * 45)",
+      "total": "966",
+      "correct": true,
+      "output_tokens": 42
+    },
+    {
+      "expression": "(2 * 2 * 129) + (4 * 85) + (2 * 4 * 2.50) + (2 * 45)",
+      "total": "966",
+      "correct": true,
+      "output_tokens": 42
+    },
+    {
+      "expression": "2 * (129 * 2) + 85 * 4 + 2.50 * 2 * 4 + 45 * 2",
+      "total": "966",
+      "correct": true,
+      "output_tokens": 39
+    }
+  ]
+}
+Saved D:\uni\iao1\sem1\agenticai\lab4\results\exp2.json

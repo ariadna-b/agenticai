@@ -1,0 +1,41 @@
+
+What is today's date?
+I do not know today's date because I do not have access to real-time information or a system clock. Please check the date and time settings on your device.
+
+What is the cheapest flight from Iasi to Rome next Tuesday, and how much does it cost?
+I do not have access to real-time flight data or current ticket prices. To find the cheapest flight from Iași (IAS) to Rome (ROM) for next Tuesday, I recommend checking flight comparison websites like Google Flights, Skyscanner, or Kayak, or looking directly at the websites of airlines that operate routes between Iași and Rome, such as Wizz Air or Ryanair.
+
+Which concerts are on in Rome in the second week of May 2027?
+I do not have access to real-time information or events scheduled for future dates such as May 2027. Concert schedules that far in advance are typically not announced yet. I recommend checking platforms like Ticketone, Resident Advisor, Bandsintown, or official venue websites closer to the date.
+
+Is the Borghese Gallery in Rome open on Mondays, and how do you get tickets?
+Here is the information you need regarding the Borghese Gallery (*Galleria Borghese*):
+
+### Is it open on Mondays?
+**No, the Borghese Gallery is closed on Mondays.** 
+
+Its standard operating hours are:
+* **Tuesday to Sunday:** 9:00 AM – 7:00 PM (Last entry is usually at 5:45 PM).
+* **Closed:** Mondays, December 25th, and January 1st.
+
+---
+
+### How to get tickets
+Visiting the Borghese Gallery requires careful planning because **advance booking is strictly mandatory** for everyone (even children and those eligible for free entry), and ticket slots sell out weeks—sometimes months—in advance. 
+
+You cannot just walk up and buy a ticket at the door. Here is how to get them:
+
+#### 1. Official Booking Channels (Recommended)
+* **Website:** [Borghese Gallery Official Ticketing Partner](https://galleriaborghese.beniculturali.it/en/)
+* **Phone:** Call the official call center at **+39 06 32810** (English-speaking operators are available). 
+
+#### 2. Important Rules to Know Before You Buy
+* **Strict Time Slots:** Entry is timed, and visitors are allowed inside in 2-hour blocks (e.g., 9:00 AM – 11:00 AM, 11:00 AM – 1:00 PM). 
+* **Mandatory Exit:** Everyone must leave the galleries at the end of the 2-hour slot so the rooms can be cleared for the next group.
+* **Arrive Early:** You must arrive at least **30 minutes before** your scheduled time slot to pick up your tickets or clear security and check bags (large bags and backpacks are not allowed inside and must be checked).
+
+#### 3. What if tickets are sold out online?
+If the official website shows no availability for your dates, you have a couple of alternatives:
+* **Roma Pass:** The Borghese Gallery is included in the Roma Pass (a sightseeing card). However, **you must still reserve your time slot in advance** either by phone (+39 06 32810) or through the official ticketing site, specifying that you hold a Roma Pass. *Note: Roma Pass availability is also limited and subject to the same sell-out issues.*
+* **Guided Tours:** Third-party tour operators (like Viator, GetYourGuide, or Walks of Italy) buy blocks of tickets in advance. If official tickets are gone, you can often secure entry by booking a guided tour through one of these platforms.
+Saved D:\uni\iao1\sem1\agenticai\lab4\results\exp1.json

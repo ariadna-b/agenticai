@@ -1,0 +1,477 @@
+{
+  "recorded_at": "2026-11-26T16:12:58.599747+02:00",
+  "model": "gemini-3.5-flash-lite",
+  "calls": 78,
+  "input_tokens": 25872,
+  "output_tokens": 11648,
+  "data": [
+    {
+      "question": 1,
+      "mode": "loop",
+      "correct": 3,
+      "runs": 3,
+      "median_calls": 2,
+      "median_input_tokens": 1238,
+      "median_tool_seconds": 4.0,
+      "median_total_seconds": 10.534871300013037,
+      "samples": [
+        {
+          "run": 1,
+          "answer": "Here is the cost breakdown for one person starting from Iasi on 12 May 2027 (including a one-way flight and 3 nights in a central 3-star hotel):\n\n* **Rome:**\n  * Flight (Iasi to Rome): €142\n  * Hotel (3 nights): €288\n  * **Total:** **€430**\n\n* **Barcelona:**\n  * Flight (Iasi to Barcelona): €118\n  * Hotel (3 nights): €363\n  * **Total:** **€481**\n\n**Rome** is cheaper overall by €51, mainly due to lower hotel prices, even though Barcelona has the cheaper flight.",
+          "correct": true,
+          "calls": 2,
+          "input_tokens": 1238,
+          "tool_seconds": 4.0,
+          "total_seconds": 27.476781600009417
+        },
+        {
+          "run": 2,
+          "answer": "For a trip starting from Iasi on 12 May 2027 (including a one-way flight and 3 nights in a central 3-star double room):\n\n* **Rome:** Flight (€142) + Hotel (€288) = **€430 total**\n* **Barcelona:** Flight (€118) + Hotel (€363) = **€481 total**\n\n**Rome** is cheaper by €51.",
+          "correct": true,
+          "calls": 2,
+          "input_tokens": 1238,
+          "tool_seconds": 4.0,
+          "total_seconds": 10.534871300013037
+        },
+        {
+          "run": 3,
+          "answer": "Comparing the total cost for one person departing from Iași on 12 May 2027 (flight + 3 nights in a central 3-star hotel):\n\n* **Rome:** \n  * Flight: €142\n  * Hotel (3 nights): €288\n  * **Total: €430**\n\n* **Barcelona:** \n  * Flight: €118\n  * Hotel (3 nights): €363\n  * **Total: €481**\n\n**Rome** is cheaper by €51 overall (€430 vs. €481).",
+          "correct": true,
+          "calls": 2,
+          "input_tokens": 1238,
+          "tool_seconds": 4.0,
+          "total_seconds": 5.991374999983236
+        }
+      ]
+    },
+    {
+      "question": 1,
+      "mode": "plan",
+      "correct": 3,
+      "runs": 3,
+      "median_calls": 2,
+      "median_input_tokens": 430,
+      "median_tool_seconds": 4.003009899985045,
+      "median_total_seconds": 8.98503479998908,
+      "samples": [
+        {
+          "run": 1,
+          "answer": "Based on the evidence:\n\n* **Rome:** Flight (142 €) + Hotel 3 nights (288 €) = **430 €**\n* **Barcelona:** Flight (118 €) + Hotel 3 nights (363 €) = **481 €**\n\n**Rome** is cheaper.",
+          "correct": true,
+          "calls": 2,
+          "input_tokens": 430,
+          "tool_seconds": 4.002745900012087,
+          "total_seconds": 8.98503479998908
+        },
+        {
+          "run": 2,
+          "answer": "To determine which is cheaper for one person (flight plus 3 hotel nights) starting from Iasi on 12 May 2027:\n\n* **Rome:** Flight (142 €) + Hotel (288 €) = **430 €**\n* **Barcelona:** Flight (118 €) + Hotel (363 €) = **481 €**\n\n**Rome** is cheaper, with a total cost of 430 € compared to Barcelona's 481 €.",
+          "correct": true,
+          "calls": 2,
+          "input_tokens": 430,
+          "tool_seconds": 4.003009899985045,
+          "total_seconds": 32.678841399989324
+        },
+        {
+          "run": 3,
+          "answer": "To determine which is cheaper, we calculate the total cost (flight plus 3 hotel nights) for each destination using the provided evidence:\n\n* **Rome:** Flight (142 €) + Hotel (288 €) = **430 €**\n* **Barcelona:** Flight (118 €) + Hotel (363 €) = **481 €**\n\n**Rome** is cheaper, with a total cost of 430 € compared to Barcelona's 481 €.",
+          "correct": true,
+          "calls": 2,
+          "input_tokens": 430,
+          "tool_seconds": 4.003732200013474,
+          "total_seconds": 6.589658699987922
+        }
+      ]
+    },
+    {
+      "question": 1,
+      "mode": "parallel",
+      "correct": 3,
+      "runs": 3,
+      "median_calls": 2,
+      "median_input_tokens": 430,
+      "median_tool_seconds": 1.0052150999836158,
+      "median_total_seconds": 11.560239499987802,
+      "samples": [
+        {
+          "run": 1,
+          "answer": "Based on the provided evidence:\n* **Rome total:** €142 (flight) + €288 (hotel) = €430\n* **Barcelona total:** €118 (flight) + €363 (hotel) = €481\n\nRome is cheaper.",
+          "correct": true,
+          "calls": 2,
+          "input_tokens": 430,
+          "tool_seconds": 1.0076507999910973,
+          "total_seconds": 11.560239499987802
+        },
+        {
+          "run": 2,
+          "answer": "Based on the evidence:\n\n* **Rome:** Flight (142 EUR) + 3 hotel nights (288 EUR) = **430 EUR**\n* **Barcelona:** Flight (118 EUR) + 3 hotel nights (363 EUR) = **481 EUR**\n\nRome is cheaper.",
+          "correct": true,
+          "calls": 2,
+          "input_tokens": 430,
+          "tool_seconds": 1.0036350000009406,
+          "total_seconds": 5.494233699981123
+        },
+        {
+          "run": 3,
+          "answer": "Based on the evidence provided:\n\n* **Rome total:** Flight (142 EUR) + Hotel (288 EUR) = 430 EUR\n* **Barcelona total:** Flight (118 EUR) + Hotel (363 EUR) = 481 EUR\n\nRome is cheaper.",
+          "correct": true,
+          "calls": 2,
+          "input_tokens": 430,
+          "tool_seconds": 1.0052150999836158,
+          "total_seconds": 31.15599969998584
+        }
+      ]
+    },
+    {
+      "question": 2,
+      "mode": "loop",
+      "correct": 3,
+      "runs": 3,
+      "median_calls": 2,
+      "median_input_tokens": 1035,
+      "median_tool_seconds": 3.0,
+      "median_total_seconds": 10.057001100009074,
+      "samples": [
+        {
+          "run": 1,
+          "answer": "Here is the current weather in the requested cities:\n\n* **Rome:** 24°C, sunny\n* **Barcelona:** 22°C, cloudy\n* **Lisbon:** 21°C, windy",
+          "correct": true,
+          "calls": 2,
+          "input_tokens": 1035,
+          "tool_seconds": 3.0,
+          "total_seconds": 40.29290299999411
+        },
+        {
+          "run": 2,
+          "answer": "Here is the current weather in the cities you requested:\n\n* **Rome:** 24°C, sunny\n* **Barcelona:** 22°C, cloudy\n* **Lisbon:** 21°C, windy",
+          "correct": true,
+          "calls": 2,
+          "input_tokens": 1035,
+          "tool_seconds": 3.0,
+          "total_seconds": 7.08086230000481
+        },
+        {
+          "run": 3,
+          "answer": "Here is the current weather in the cities you requested:\n\n* **Rome:** 24°C, sunny\n* **Barcelona:** 22°C, cloudy\n* **Lisbon:** 21°C, windy",
+          "correct": true,
+          "calls": 2,
+          "input_tokens": 1035,
+          "tool_seconds": 3.0,
+          "total_seconds": 10.057001100009074
+        }
+      ]
+    },
+    {
+      "question": 2,
+      "mode": "plan",
+      "correct": 3,
+      "runs": 3,
+      "median_calls": 2,
+      "median_input_tokens": 250,
+      "median_tool_seconds": 3.001650799997151,
+      "median_total_seconds": 7.425234599999385,
+      "samples": [
+        {
+          "run": 1,
+          "answer": "Based on the provided evidence:\n- Rome: 24 C, sunny\n- Barcelona: 22 C, cloudy\n- Lisbon: 21 C, windy",
+          "correct": true,
+          "calls": 2,
+          "input_tokens": 250,
+          "tool_seconds": 3.002317399979802,
+          "total_seconds": 6.756874599988805
+        },
+        {
+          "run": 2,
+          "answer": "Based on the provided evidence:\n- Rome: 24 C, sunny\n- Barcelona: 22 C, cloudy\n- Lisbon: 21 C, windy",
+          "correct": true,
+          "calls": 2,
+          "input_tokens": 250,
+          "tool_seconds": 3.001650799997151,
+          "total_seconds": 8.459020300011616
+        },
+        {
+          "run": 3,
+          "answer": "Based on the provided evidence:\n- Rome: 24 C, sunny\n- Barcelona: 22 C, cloudy\n- Lisbon: 21 C, windy",
+          "correct": true,
+          "calls": 2,
+          "input_tokens": 250,
+          "tool_seconds": 3.0015821999986656,
+          "total_seconds": 7.425234599999385
+        }
+      ]
+    },
+    {
+      "question": 2,
+      "mode": "parallel",
+      "correct": 3,
+      "runs": 3,
+      "median_calls": 2,
+      "median_input_tokens": 250,
+      "median_tool_seconds": 1.00380830001086,
+      "median_total_seconds": 6.2309062000131235,
+      "samples": [
+        {
+          "run": 1,
+          "answer": "Based on the provided evidence:\n- Rome: 24 C, sunny\n- Barcelona: 22 C, cloudy\n- Lisbon: 21 C, windy",
+          "correct": true,
+          "calls": 2,
+          "input_tokens": 250,
+          "tool_seconds": 1.0022945999808144,
+          "total_seconds": 5.625040100014303
+        },
+        {
+          "run": 2,
+          "answer": "Based on the provided evidence, the weather right now is:\n- **Rome:** 24 C, sunny\n- **Barcelona:** 22 C, cloudy\n- **Lisbon:** 21 C, windy",
+          "correct": true,
+          "calls": 2,
+          "input_tokens": 250,
+          "tool_seconds": 1.00380830001086,
+          "total_seconds": 9.089726800011704
+        },
+        {
+          "run": 3,
+          "answer": "Based on the provided evidence:\n- Rome: 24 C, sunny\n- Barcelona: 22 C, cloudy\n- Lisbon: 21 C, windy",
+          "correct": true,
+          "calls": 2,
+          "input_tokens": 250,
+          "tool_seconds": 1.0040760000119917,
+          "total_seconds": 6.2309062000131235
+        }
+      ]
+    },
+    {
+      "question": 3,
+      "mode": "loop",
+      "correct": 2,
+      "runs": 3,
+      "median_calls": 3,
+      "median_input_tokens": 1881,
+      "median_tool_seconds": 4.0,
+      "median_total_seconds": 8.600276499986649,
+      "samples": [
+        {
+          "run": 1,
+          "answer": "To get from Iasi to Lisbon on 12 May 2027 (with a connection via Bucharest) and stay for 3 hotel nights, the breakdown for one person is as follows:\n\n* **Flight (Iasi to Bucharest):** €39\n* **Flight (Bucharest to Lisbon):** €167\n* **Hotel (3 nights in Lisbon):** €222\n\n**Total Cost:** €428",
+          "correct": true,
+          "calls": 3,
+          "input_tokens": 1881,
+          "tool_seconds": 4.0,
+          "total_seconds": 7.864862299989909
+        },
+        {
+          "run": 2,
+          "answer": "To travel from Iasi to Lisbon on 12 May 2027 (connecting via Bucharest) and stay for 3 nights, the estimated cost for one person is **328 EUR**:\n\n* **Flight (Iasi to Bucharest):** 39 EUR\n* **Flight (Bucharest to Lisbon):** 167 EUR\n* **Hotel (3 nights, central 3-star double room):** 222 EUR *(Note: hotel price is for a double room, so if you are traveling alone you would pay the full 222 EUR room rate)*",
+          "correct": false,
+          "calls": 3,
+          "input_tokens": 1881,
+          "tool_seconds": 4.0,
+          "total_seconds": 11.366299200017238
+        },
+        {
+          "run": 3,
+          "answer": "To get from Iasi to Lisbon on 12 May 2027 (via Bucharest) and stay for 3 hotel nights, the breakdown for one person is as follows:\n\n* **Flight from Iasi to Bucharest:** €39\n* **Flight from Bucharest to Lisbon:** €167\n* **Hotel (3 nights in a central 3-star double room):** €222\n\n**Total cost:** €428",
+          "correct": true,
+          "calls": 3,
+          "input_tokens": 1881,
+          "tool_seconds": 4.0,
+          "total_seconds": 8.600276499986649
+        }
+      ]
+    },
+    {
+      "question": 3,
+      "mode": "plan",
+      "correct": 0,
+      "runs": 3,
+      "median_calls": 2,
+      "median_input_tokens": 339,
+      "median_tool_seconds": 4.00225620000856,
+      "median_total_seconds": 11.612506000004942,
+      "samples": [
+        {
+          "run": 1,
+          "answer": "The evidence is not enough because the nearest airport for Lisbon is unknown, no flights were found from Iasi to Lisbon for 12 May 2027, and the flight cost is missing.",
+          "correct": false,
+          "calls": 2,
+          "input_tokens": 339,
+          "tool_seconds": 4.003594600013457,
+          "total_seconds": 12.644365499989362
+        },
+        {
+          "run": 2,
+          "answer": "The evidence is missing the flight price from Iasi to Lisbon because the town Lisbon is unknown and no flights were found.",
+          "correct": false,
+          "calls": 2,
+          "input_tokens": 339,
+          "tool_seconds": 4.001684699993348,
+          "total_seconds": 7.190757900010794
+        },
+        {
+          "run": 3,
+          "answer": "The evidence is missing the flight price from Iasi to Lisbon because the town Lisbon is unknown and no flights were found for that route.",
+          "correct": false,
+          "calls": 2,
+          "input_tokens": 339,
+          "tool_seconds": 4.00225620000856,
+          "total_seconds": 11.612506000004942
+        }
+      ]
+    },
+    {
+      "question": 3,
+      "mode": "parallel",
+      "correct": 0,
+      "runs": 3,
+      "median_calls": 2,
+      "median_input_tokens": 339,
+      "median_tool_seconds": 2.0058095000276808,
+      "median_total_seconds": 11.533338400011417,
+      "samples": [
+        {
+          "run": 1,
+          "answer": "The evidence is not enough to answer the question because the nearest airport for Lisbon is unknown, no flights were found from Iasi to Lisbon for 12 May 2027, and the flight cost is missing.",
+          "correct": false,
+          "calls": 2,
+          "input_tokens": 339,
+          "tool_seconds": 2.0058095000276808,
+          "total_seconds": 6.128205699991668
+        },
+        {
+          "run": 2,
+          "answer": "The evidence is not enough because the nearest airport for Lisbon is unknown, no flights were found from Iasi to Lisbon for 12 May 2027, and the flight cost is missing.",
+          "correct": false,
+          "calls": 2,
+          "input_tokens": 339,
+          "tool_seconds": 2.0065629000018816,
+          "total_seconds": 35.67632479997701
+        },
+        {
+          "run": 3,
+          "answer": "The evidence is not enough because the nearest airport for Lisbon is unknown, no flights were found from Iasi to Lisbon for 12 May 2027, and the flight cost is missing.",
+          "correct": false,
+          "calls": 2,
+          "input_tokens": 339,
+          "tool_seconds": 2.0053453000145964,
+          "total_seconds": 11.533338400011417
+        }
+      ]
+    },
+    {
+      "question": 4,
+      "mode": "loop",
+      "correct": 3,
+      "runs": 3,
+      "median_calls": 3,
+      "median_input_tokens": 1688,
+      "median_tool_seconds": 3.0,
+      "median_total_seconds": 7.483674100018106,
+      "samples": [
+        {
+          "run": 1,
+          "answer": "Your nearest airport is in **Iasi**. \n\nOn 12 May 2026, it is cheaper to fly to **Barcelona**:\n* **Iasi to Barcelona:** €118\n* **Iasi to Rome:** €142",
+          "correct": true,
+          "calls": 3,
+          "input_tokens": 1688,
+          "tool_seconds": 3.0,
+          "total_seconds": 15.336653899983503
+        },
+        {
+          "run": 2,
+          "answer": "Your nearest airport is Iasi. \n\nOn 12 May 2027, the cheapest one-way economy ticket from Iasi to Barcelona is **€118**, while a flight from Iasi to Rome costs **€142**. Therefore, it is cheaper to fly to Barcelona.",
+          "correct": true,
+          "calls": 3,
+          "input_tokens": 1688,
+          "tool_seconds": 3.0,
+          "total_seconds": 5.33906259998912
+        },
+        {
+          "run": 3,
+          "answer": "Your nearest airport is in **Iasi**. \n\nOn 12 May 2026, it is cheaper to fly to **Barcelona** (€118) than to Rome (€142).",
+          "correct": true,
+          "calls": 3,
+          "input_tokens": 1688,
+          "tool_seconds": 3.0,
+          "total_seconds": 7.483674100018106
+        }
+      ]
+    },
+    {
+      "question": 4,
+      "mode": "plan",
+      "correct": 3,
+      "runs": 3,
+      "median_calls": 2,
+      "median_input_tokens": 372,
+      "median_tool_seconds": 3.002191199979279,
+      "median_total_seconds": 7.771844400005648,
+      "samples": [
+        {
+          "run": 1,
+          "answer": "Based on the evidence, it is cheaper to fly to Barcelona (118 EUR) than to Rome (142 EUR) on 12 May 2027.",
+          "correct": true,
+          "calls": 2,
+          "input_tokens": 372,
+          "tool_seconds": 3.001259000011487,
+          "total_seconds": 4.802920399990398
+        },
+        {
+          "run": 2,
+          "answer": "Based on the evidence, it is cheaper to fly to Barcelona (118 EUR) than to Rome (142 EUR) on 12 May.",
+          "correct": true,
+          "calls": 2,
+          "input_tokens": 372,
+          "tool_seconds": 3.002191199979279,
+          "total_seconds": 7.771844400005648
+        },
+        {
+          "run": 3,
+          "answer": "Based on the evidence, it is cheaper to fly to Barcelona. \n\nThe flight from Iasi (your nearest airport) to Barcelona on 12 May 2027 costs 118 EUR, while the flight to Rome costs 142 EUR.",
+          "correct": true,
+          "calls": 2,
+          "input_tokens": 372,
+          "tool_seconds": 3.0022994999890216,
+          "total_seconds": 8.964931399998022
+        }
+      ]
+    },
+    {
+      "question": 4,
+      "mode": "parallel",
+      "correct": 3,
+      "runs": 3,
+      "median_calls": 2,
+      "median_input_tokens": 372,
+      "median_tool_seconds": 2.00974799998221,
+      "median_total_seconds": 6.280304600019008,
+      "samples": [
+        {
+          "run": 1,
+          "answer": "Based on the provided evidence, it is cheaper to fly to Barcelona. The flight from your nearest airport (Iasi) to Barcelona costs 118 EUR, while the flight to Rome costs 142 EUR.",
+          "correct": true,
+          "calls": 2,
+          "input_tokens": 372,
+          "tool_seconds": 2.00974799998221,
+          "total_seconds": 6.168180799984839
+        },
+        {
+          "run": 2,
+          "answer": "Based on the provided evidence, it is cheaper to fly to Barcelona. The flight from Iasi (your nearest airport) to Barcelona on 12 May costs 118 EUR, while the flight to Rome costs 142 EUR.",
+          "correct": true,
+          "calls": 2,
+          "input_tokens": 372,
+          "tool_seconds": 2.004526500008069,
+          "total_seconds": 30.73389100001077
+        },
+        {
+          "run": 3,
+          "answer": "Based on the evidence provided, it is cheaper to fly to Barcelona. \n\nThe flight from your nearest airport (Iasi) to Barcelona on 12 May costs 118 EUR, whereas the flight to Rome costs 142 EUR.",
+          "correct": true,
+          "calls": 2,
+          "input_tokens": 372,
+          "tool_seconds": 2.0104473999817856,
+          "total_seconds": 6.280304600019008
+        }
+      ]
+    }
+  ]
+}

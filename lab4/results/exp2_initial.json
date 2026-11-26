@@ -1,0 +1,157 @@
+{
+  "recorded_at": "2026-11-26T16:03:27.303261+02:00",
+  "model": "gemini-3.5-flash-lite",
+  "calls": 15,
+  "input_tokens": 2220,
+  "output_tokens": 2581,
+  "data": [
+    {
+      "variant": "short",
+      "correct": 0,
+      "parsed": 5,
+      "runs": 5,
+      "average_output_tokens": 9,
+      "vote": [
+        [
+          [
+            "yes",
+            131.0
+          ],
+          2
+        ]
+      ],
+      "samples": [
+        [
+          [
+            "yes",
+            150.0
+          ],
+          9,
+          "Answer: yes, EUR 150"
+        ],
+        [
+          [
+            "yes",
+            131.0
+          ],
+          9,
+          "Answer: yes, EUR 131"
+        ],
+        [
+          [
+            "yes",
+            132.0
+          ],
+          9,
+          "Answer: yes, EUR 132"
+        ],
+        [
+          [
+            "yes",
+            131.0
+          ],
+          9,
+          "Answer: yes, EUR 131"
+        ],
+        [
+          [
+            "yes",
+            132.0
+          ],
+          9,
+          "Answer: yes, EUR 132"
+        ]
+      ]
+    },
+    {
+      "variant": "better",
+      "correct": 3,
+      "parsed": 3,
+      "runs": 5,
+      "average_output_tokens": 387.4,
+      "vote": [
+        [
+          [
+            "yes",
+            34.0
+          ],
+          3
+        ]
+      ],
+      "samples": [
+        [
+          [
+            "yes",
+            34.0
+          ],
+          319,
+          "Answer: yes, 34"
+        ],
+        [
+          [
+            "yes",
+            34.0
+          ],
+          378,
+          "Answer: yes, 34"
+        ],
+        [
+          null,
+          447,
+          "Answer: yes, 34 EUR"
+        ],
+        [
+          null,
+          391,
+          "Answer: yes, 34 EUR"
+        ],
+        [
+          [
+            "yes",
+            34.0
+          ],
+          402,
+          "Answer: yes, 34"
+        ]
+      ]
+    },
+    {
+      "variant": "code",
+      "correct": 2,
+      "runs": 5,
+      "average_output_tokens": 119.8,
+      "samples": [
+        {
+          "expression": "129 * 2 * 2 + 85 * 4 + 2.50 * 2 * 4 + 45 * 2",
+          "total": "966",
+          "correct": true,
+          "output_tokens": 74
+        },
+        {
+          "expression": "1000 - (129 * 2 * 2 + 85 * 4 + 2.50 * 2 * 4 + 45 * 2)",
+          "total": "34",
+          "correct": false,
+          "output_tokens": 73
+        },
+        {
+          "expression": "1000 - (2 * 2 * 129 + 1 * 4 * 85 + 2 * 4 * 2.5 + 2 * 45)",
+          "total": "34",
+          "correct": false,
+          "output_tokens": 190
+        },
+        {
+          "expression": "1000 - (2 * 2 * 129 + 4 * 85 + 2 * 4 * 2.50 + 2 * 45)",
+          "total": "34",
+          "correct": false,
+          "output_tokens": 188
+        },
+        {
+          "expression": "129 * 2 * 2 + 85 * 4 + 2.50 * 2 * 4 + 45 * 2",
+          "total": "966",
+          "correct": true,
+          "output_tokens": 74
+        }
+      ]
+    }
+  ]
+}

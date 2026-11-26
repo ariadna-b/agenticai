@@ -1,0 +1,1 @@
+UnicodeEncodeError: 'charmap' codec can't encode character '\u0219' in position 263: character maps to <undefined>
